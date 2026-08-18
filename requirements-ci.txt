@@ -1,0 +1,7 @@
+# Minimal dependencies to run the quantlib unittest suite in CI.
+# (The full research pipelines need more — yfinance, matplotlib, streamlit, etc. —
+# but the tests only exercise the pure quantlib engines on synthetic data.)
+numpy==2.0.2
+pandas==2.3.3
+scipy==1.13.1
+cvxpy==1.7.5

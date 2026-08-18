@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quantlib"
+version = "0.1.0"
+description = "Shared research library for the portfolio-construction project series"
+requires-python = ">=3.9"
+
+[tool.setuptools]
+packages = ["quantlib"]
